@@ -2268,6 +2268,10 @@ def get_overlay_modules_list():
         mgk_64_device_modules.append("oem/tinno_charger/typec/aw35616/aw35616.ko")
         mgk_64_device_modules.append("oem/tinno_charger/typec/husb320/husb320.ko")
 
+    if "sea_overlay.config" in DEFCONFIG_OVERLAYS:
+        mgk_64_device_modules.append("drivers/gpu/drm/panel/panel-sea-k7sr-38-0c-0a-fhdp-vdo.ko")
+        mgk_64_device_modules.append("drivers/power/supply/bq2597x_charger.ko")
+
     if "mt6761_overlay.config" in DEFCONFIG_OVERLAYS:
         mgk_64_kleaf_modules.append("//vendor/mediatek/kernel_modules/connectivity/wlan/core/gen4m/build/connac1x/6765:wlan_drv_gen4m_6765")
         mgk_64_kleaf_eng_modules.remove("//vendor/mediatek/tests/kernel/ktf_testcase:ktf_testcase")

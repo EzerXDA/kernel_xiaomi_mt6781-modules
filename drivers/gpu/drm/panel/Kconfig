@@ -885,3 +885,13 @@ config DRM_PANEL_ROSEMARY_S6E8FC0
 	  Say Y here to enable support for the 1080x2400 AMOLED video-mode
 	  DSI panel variants (k7_38_0c_0a, k7_44_06_0b, k7_44_0e_0b) used on
 	  Redmi Note 10S and POCO M5s (rosemary).
+
+config DRM_PANEL_SEA_K7SR
+	tristate "Xiaomi sea (Redmi Note 12S) 90Hz AMOLED VDO DSI panel"
+	depends on OF
+	depends on DRM_MIPI_DSI
+	depends on BACKLIGHT_CLASS_DEVICE
+	help
+	  Say Y or M here to enable support for the 90Hz AMOLED VDO DSI panel
+	  variants (dsi_panel_k7sr_38_0c_0a_video, dsi_panel_k7sr_38_0c_0b_video)
+	  used on Xiaomi Redmi Note 12S (sea / MT6781).
