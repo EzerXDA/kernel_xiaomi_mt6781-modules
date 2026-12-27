@@ -1,0 +1,66 @@
+# SPDX-License-Identifier: GPL-2.0
+
+ifeq ($(CONFIG_DEVICE_MODULES_ALLOW_BUILTIN),y)
+
+dm_prefix := $(if $(filter $(DEVICE_MODULES_REL_DIR),$(src)),,$(DEVICE_MODULES_REL_DIR)/)
+
+subdir-ccflags-y += -Werror=implicit-function-declaration \
+		-Werror=return-type \
+		-I$(DEVICE_MODULES_PATH)/include \
+		-I$(DEVICE_MODULES_PATH)/include/uapi
+
+obj-y += $(dm_prefix)drivers/memory/
+obj-y += $(dm_prefix)drivers/iio/adc/
+obj-y += $(dm_prefix)drivers/mfd/
+obj-y += $(dm_prefix)drivers/nvmem/
+obj-y += $(dm_prefix)drivers/dma/mediatek/
+obj-y += $(dm_prefix)drivers/ufs/
+obj-y += $(dm_prefix)drivers/char/
+obj-y += $(dm_prefix)drivers/clk/mediatek/
+obj-y += $(dm_prefix)drivers/clocksource/
+obj-y += $(dm_prefix)drivers/cpufreq/
+obj-y += $(dm_prefix)drivers/soc/mediatek/
+obj-y += $(dm_prefix)drivers/watchdog/
+obj-y += $(dm_prefix)drivers/dma-buf/heaps/
+obj-y += $(dm_prefix)drivers/regulator/
+obj-y += $(dm_prefix)drivers/leds/
+obj-y += $(dm_prefix)drivers/pinctrl/mediatek/
+obj-y += $(dm_prefix)drivers/power/supply/
+obj-y += $(dm_prefix)drivers/rtc/
+obj-y += $(dm_prefix)drivers/remoteproc/
+obj-y += $(dm_prefix)drivers/rpmsg/
+obj-y += $(dm_prefix)drivers/input/keyboard/
+obj-y += $(dm_prefix)drivers/phy/mediatek/
+obj-y += $(dm_prefix)drivers/thermal/mediatek/
+obj-y += $(dm_prefix)drivers/spmi/
+obj-y += $(dm_prefix)drivers/tty/serial/8250/
+obj-y += $(dm_prefix)drivers/reset/
+obj-y += $(dm_prefix)drivers/mailbox/
+obj-y += $(dm_prefix)drivers/interconnect/
+obj-y += $(dm_prefix)drivers/i2c/busses/
+obj-y += $(dm_prefix)drivers/i3c/master/
+obj-y += $(dm_prefix)drivers/pwm/
+obj-y += $(dm_prefix)drivers/spi/
+obj-y += $(dm_prefix)drivers/iommu/
+obj-y += $(dm_prefix)drivers/mmc/host/
+obj-y += $(dm_prefix)drivers/tee/
+obj-y += $(dm_prefix)drivers/gpu/drm/mediatek/
+obj-y += $(dm_prefix)drivers/input/touchscreen/
+obj-y += $(dm_prefix)drivers/input/fingerprint/
+obj-y += $(dm_prefix)drivers/gpu/drm/panel/
+obj-y += $(dm_prefix)drivers/gpu/drm/bridge/
+obj-y += $(dm_prefix)drivers/gpu/mediatek/
+obj-y += $(dm_prefix)drivers/media/platform/
+obj-y += $(dm_prefix)drivers/usb/
+obj-y += $(dm_prefix)drivers/net/ethernet/stmicro/
+obj-y += $(dm_prefix)drivers/net/phy/
+obj-y += $(dm_prefix)drivers/devfreq/
+obj-y += $(dm_prefix)drivers/misc/mediatek/
+obj-y += $(dm_prefix)drivers/misc/aw8622_haptic/
+obj-y += $(dm_prefix)sound/soc/codecs/
+obj-y += $(dm_prefix)sound/soc/mediatek/
+obj-y += $(dm_prefix)sound/virtio/
+obj-y += $(dm_prefix)drivers/pci/controller/
+obj-y += $(dm_prefix)drivers/video/backlight/
+
+endif

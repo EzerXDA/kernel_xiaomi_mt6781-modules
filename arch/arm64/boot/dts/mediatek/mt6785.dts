@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: (GPL-2.0 OR MIT)
+/*
+ * Copyright (c) 2026 MediaTek MT6785 Linux 6.6 Port
+ */
+
+/dts-v1/;
+
+#include "mt6785.dtsi"
+
+/ {
+	model = "MediaTek MT6785";
+	compatible = "mediatek,mt6785";
+};
