@@ -22,6 +22,7 @@ Private adaptation of Linux 6.6 (MediaTek MGKI) for **Redmi Note 12S (`sea`, MT6
 
 ## Build Command on Linux Server
 ```bash
+export BUILD_CONFIG=kernel_device_modules-6.6/build.config.sea
 export DEFCONFIG_OVERLAYS="mt6781_overlay.config sea_overlay.config lineage.config"
 export MODE=user
 ./kernel_device_modules-6.6/build_mgk_64_k66.sh
