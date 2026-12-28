@@ -2271,6 +2271,7 @@ def get_overlay_modules_list():
     if "sea_overlay.config" in DEFCONFIG_OVERLAYS:
         mgk_64_device_modules.append("drivers/gpu/drm/panel/panel-sea-k7sr-38-0c-0a-fhdp-vdo.ko")
         mgk_64_device_modules.append("drivers/power/supply/bq2597x_charger.ko")
+        mgk_64_device_modules.append("drivers/misc/aw8622_haptic/aw8622_haptic.ko")
 
     if "mt6761_overlay.config" in DEFCONFIG_OVERLAYS:
         mgk_64_kleaf_modules.append("//vendor/mediatek/kernel_modules/connectivity/wlan/core/gen4m/build/connac1x/6765:wlan_drv_gen4m_6765")
