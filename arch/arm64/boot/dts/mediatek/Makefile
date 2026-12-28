@@ -14,4 +14,4 @@ DTC_INCLUDE += $(dir $(src))
 DTC_FLAGS += -@
 
 dtb-$(CONFIG_ARCH_MEDIATEK) += mt6768.dtb mt6781.dtb mt6785.dtb
-dtb-$(CONFIG_ARCH_MEDIATEK) += lamu.dtbo lamulite.dtbo rosemary.dtbo sea.dtbo
+dtb-$(CONFIG_ARCH_MEDIATEK) += sea.dtbo
